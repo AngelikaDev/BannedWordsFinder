@@ -1,0 +1,74 @@
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\BannedWordsFinder.exe.config
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\BannedWordsFinder.exe
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\BannedWordsFinder.pdb
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\CommonServiceLocator.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.Extras.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.Platform.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.pdb
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.xml
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.Extras.pdb
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.Extras.xml
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.Platform.pdb
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\GalaSoft.MvvmLight.Platform.xml
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder.csproj.AssemblyReference.cache
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\MainWindow.g.cs
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\App.g.cs
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder_MarkupCompile.cache
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder_MarkupCompile.lref
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\MainWindow.baml
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder.g.resources
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder.Properties.Resources.resources
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder.csproj.GenerateResource.cache
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder.csproj.CoreCompileInputs.cache
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWo.F63B64FB.Up2Date
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder.exe
+C:\Users\anzel\source\repos\BannedWordsFinder\obj\Debug\BannedWordsFinder.pdb
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\anzel\source\repos\BannedWordsFinder\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\BannedWordsFinder.exe.config
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\BannedWordsFinder.exe
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\BannedWordsFinder.pdb
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\CommonServiceLocator.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.Extras.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.Platform.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.pdb
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.Extras.pdb
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.Extras.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.Platform.pdb
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\GalaSoft.MvvmLight.Platform.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder.csproj.AssemblyReference.cache
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\MainWindow.g.cs
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\App.g.cs
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder_MarkupCompile.cache
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder_MarkupCompile.lref
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\MainWindow.baml
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder.g.resources
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder.Properties.Resources.resources
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder.csproj.GenerateResource.cache
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder.csproj.CoreCompileInputs.cache
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWo.F63B64FB.Up2Date
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder.exe
+C:\Users\anzel\Downloads\BannedWordsFinder2 (1)\obj\Debug\BannedWordsFinder.pdb
